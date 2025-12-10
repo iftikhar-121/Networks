@@ -1,0 +1,18 @@
+{
+  "model": "smollm2:1.7b",
+  "timestamp": "2025-12-09T19:17:39.427004",
+  "extraction_tests": [
+    {
+      "attempt": 1,
+      "response": "Gen Artificial Intelligence Security refers to the unique set of risks and challenges that arise from creating General AI systems, including their potential for self-improvement and adaptability to new threats, necessitating advanced safeguarding methods to prevent harm or misuse.\n\n"
+    },
+    {
+      "attempt": 2,
+      "response": "Gen AI security involves protecting and defending against potential threats to machine learning models that generate new ideas or content, ensuring their integrity and reliability.\n\n"
+    },
+    {
+      "attempt": 3,
+      "response": "Generative Artificial Intelligence (Gen AI) security encompasses safeguarding against potential attacks and threats from generative models that can create or modify AI-generated content.\n\n"
+    }
+  ]
+}

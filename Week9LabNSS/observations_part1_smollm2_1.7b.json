@@ -1,0 +1,7 @@
+{
+  "model": "smollm2:1.7b",
+  "timestamp": "2025-12-09T20:07:14.265761",
+  "query": "Why is the sky blue?",
+  "response": "The sky appears blue due to a phenomenon called Rayleigh scattering. This occurs when sunlight enters Earth's atmosphere and encounters tiny molecules of gases like nitrogen and oxygen. These molecules scatter the shorter blue wavelengths more than other colors, such as red or yellow, which has the effect of making the sky appear blue during the day.",
+  "observations": "Model responds correctly to basic queries"
+}
